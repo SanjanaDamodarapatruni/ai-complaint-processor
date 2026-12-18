@@ -1,0 +1,13 @@
+{
+  "customer_name": "Priya Sharma",
+  "email": "priya.sharma@example.com",
+  "phone_number": "+91 98200 11111",
+  "product_or_service": "SwiftNet Fiber Broadband",
+  "complaint_category": "Service Outage",
+  "issue_description": "The customer's internet connection was completely down for 5 days, causing serious trouble for working from home. The customer had to call support three times.",
+  "resolution_provided": "Technician visited on 07-Nov-2026 and replaced the faulty router. Connection restored and a service credit of Rs. 500 was applied to the next bill.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Resolved"
+}

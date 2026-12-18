@@ -1,0 +1,11 @@
+Feedback received via email
+From: Vikram Singh <vikram.singh@example.com>
+Phone: +91 90000 22222
+Service: QuickCab ride on 18-Nov-2026
+
+Message:
+I left my laptop bag in the cab and the driver, Mr. Ramesh, returned it to my
+home within an hour. I just want to thank your team for such honest service.
+No action needed from your side.
+
+Status: Closed

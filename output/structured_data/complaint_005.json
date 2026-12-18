@@ -1,0 +1,13 @@
+{
+  "customer_name": "Sneha Iyer",
+  "email": "sneha.iyer@example.com",
+  "phone_number": "+91 98111 33333",
+  "product_or_service": "CareShield Health Insurance",
+  "complaint_category": "Insurance/Claims",
+  "issue_description": "The customer's hospitalisation claim was rejected due to a missing discharge summary, even though it was uploaded on the portal. The customer is requesting a review of the claim.",
+  "resolution_provided": "Claim rejection under review. No final decision yet.",
+  "is_complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "No",
+  "overall_case_status": "Escalated"
+}

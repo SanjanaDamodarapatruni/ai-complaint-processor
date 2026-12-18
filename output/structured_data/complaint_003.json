@@ -1,0 +1,13 @@
+{
+  "customer_name": "Anita Desai",
+  "email": "anita.desai@example.com",
+  "phone_number": "Not provided",
+  "product_or_service": "PayEase credit card",
+  "complaint_category": "Billing/Payment",
+  "issue_description": "The customer was charged twice for the same purchase of Rs. 2,499 at an electronics store on 15-Nov-2026 on her credit card.",
+  "resolution_provided": "A refund of Rs. 2,499 has been initiated and should reflect in 5-7 business days.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "In Progress"
+}

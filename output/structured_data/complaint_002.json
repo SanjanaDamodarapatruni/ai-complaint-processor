@@ -1,0 +1,13 @@
+{
+  "customer_name": "Rahul Mehta",
+  "email": "rahul.m@example.com",
+  "phone_number": "+91 99876 54321",
+  "product_or_service": "Double-door refrigerator",
+  "complaint_category": "Delivery/Order Issue",
+  "issue_description": "The customer received a double-door refrigerator with a large dent on the left door and requested a replacement. After 10 days of no contact regarding the replacement, the customer threatened to approach the consumer forum.",
+  "resolution_provided": "None provided yet.",
+  "is_complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Escalated"
+}

@@ -1,0 +1,13 @@
+{
+  "customer_name": "Vikram Singh",
+  "email": "vikram.singh@example.com",
+  "phone_number": "+91 90000 22222",
+  "product_or_service": "QuickCab ride",
+  "complaint_category": "Feedback/Compliment",
+  "issue_description": "The customer is praising the honest service of the driver who returned a forgotten laptop bag.",
+  "resolution_provided": "None provided",
+  "is_complaint": "No",
+  "escalation_required": "No",
+  "supporting_document_available": "No",
+  "overall_case_status": "Closed"
+}

@@ -1,0 +1,13 @@
+{
+  "customer_name": "Arjun Nair",
+  "email": "Not provided",
+  "phone_number": "+91 97000 44444",
+  "product_or_service": "FoodNow App",
+  "complaint_category": "Delivery/Order Issue",
+  "issue_description": "Two items were missing from the customer's order, and the app chat was closed by the agent without providing a refund.",
+  "resolution_provided": "None provided",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Open"
+}

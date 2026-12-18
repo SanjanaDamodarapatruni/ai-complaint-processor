@@ -1,0 +1,18 @@
+CUSTOMER COMPLAINT FORM
+Customer Name: Priya Sharma
+Email: priya.sharma@example.com
+Phone: +91 98200 11111
+Service: SwiftNet Fiber Broadband (Plan: 200 Mbps)
+Date Received: 02-Nov-2026
+
+Complaint Details:
+My internet connection has been completely down for 5 days. I work from home
+and this has caused me serious trouble. I called support three times.
+
+Resolution Provided:
+Technician visited on 07-Nov-2026 and replaced the faulty router. Connection
+restored. A service credit of Rs. 500 was applied to the next bill.
+
+Escalation: Not required.
+Supporting Documents: Screenshot of speed test attached.
+Case Status: Resolved
